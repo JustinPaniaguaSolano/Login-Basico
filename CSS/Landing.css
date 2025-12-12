@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+body{
+    background-image:url(/ProyectoLogin/Img/depositphotos_4913637-stock-photo-orange-wave.jpg);
+    background-size: cover;
+    background-color: #0000ff;
+    background-position: right top;
+    position: absolute;
+}
+
+.container{
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    align-content: center;
+}
+.text{
+    margin-left: 50px;
+    z-index: 1;
+    color: white;
+}
+.titule{
+    font-size: 70px;
+    font-weight: bold;
+    font-family: "Raleway", sans-serif;
+    -webkit-text-stroke:2px black;
+    padding: 100px 0 50px 0;
+}
+.subtitule{
+    font-size: 17px;
+    font-weight: 500;
+    margin: 0 0 50px 0;
+}
+button{
+    display:inline-block;
+    width: 100px;
+    height: 50px;
+    border-radius: 15px;
+    border-style: none;
+    font-size: 20px;
+    background-color: #00d1ff;
+}
+button:hover{
+    background-color: #00d0ff91 ;
+    text-decoration: underline;
+}
+button a{
+    color:black;
+    text-decoration: none;
+    font-weight: bold;
+}
+.imagen{
+    position: relative;
+    top: 80px;
+    right: 50px;
+    z-index: -1;
+}
+
